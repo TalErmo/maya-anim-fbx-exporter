@@ -1,6 +1,6 @@
 # Maya Animation FBX Exporter
 
-A one-click export tool I wrote for the animation pipeline of **Sky Survivors**, a Unity ECS game made by a team of six.
+A one-click export tool I designed for the animation pipeline of **Sky Survivors**, a Unity ECS game made by a team of six. The Python was written by Claude from my specification; I tested it on our production rigs and refined the rules.
 Animators select the root joint and press **Run Export**; the tool makes sure what reaches Unity has the hierarchy the game expects.
 
 ## What it does
